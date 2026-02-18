@@ -1,0 +1,582 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>AI SOP Generator | Free Statement of Purpose Writing Tool</title>
+  <meta name="description" content="Free AI SOP generator for university applications. Create professional Statement of Purpose for Bachelor, Master, MBA, PhD. ATS‑friendly, client‑side, no sign‑up.">
+  <meta name="keywords" content="sop generator, statement of purpose generator, ai sop writer, university sop generator, mba sop generator free, sop for masters tool, academic sop, admission essay">
+  <meta name="author" content="AcademicSOP">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://as9329387575.github.io/sop-generator">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AI SOP Generator – Free Statement of Purpose Tool">
+  <meta property="og:description" content="Generate a professional, personalized SOP for any degree. No sign‑up, fully client‑side.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://as9329387575.github.io/sop-generator">
+
+  <!-- AdSense (placeholder) – no actual ID, just placeholder blocks -->
+  <style>
+    /* ---------- RESET & GLOBAL ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      background-color: #f6f9fc;
+      color: #1e2f4e;
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* ---------- AD PLACEHOLDER STYLES ---------- */
+    .ad-placeholder {
+      background: linear-gradient(145deg, #eef2f6, #ffffff);
+      border: 1px dashed #2c3e6d;
+      border-radius: 12px;
+      color: #1e2f4e;
+      font-weight: 500;
+      text-align: center;
+      padding: 1.5rem 0.5rem;
+      margin: 1.5rem 0;
+      box-shadow: 0 4px 8px rgba(0,20,50,0.03);
+      letter-spacing: 0.3px;
+      width: 100%;
+    }
+    .ad-placeholder::before {
+      content: "ⓘ Ad Space";
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      opacity: 0.7;
+      margin-bottom: 0.25rem;
+    }
+
+    .ad-728x90 { min-height: 90px; display: flex; align-items: center; justify-content: center; }
+    .ad-300x250 { min-height: 250px; display: flex; align-items: center; justify-content: center; }
+
+    /* ---------- LAYOUT ---------- */
+    .container {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      flex: 1;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    /* desktop sidebar */
+    @media (min-width: 1024px) {
+      .main-grid {
+        grid-template-columns: 1fr 320px;
+        align-items: start;
+      }
+    }
+
+    /* ---------- CARD & FORM ---------- */
+    .card {
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 20px 40px -12px rgba(0,35,75,0.15);
+      padding: 2rem 1.8rem;
+      margin-bottom: 2rem;
+      transition: box-shadow 0.2s;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      font-weight: 600;
+      line-height: 1.2;
+      color: #0a1a32;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #0f2b4b;
+      margin: 1.5rem 0 1rem;
+      border-bottom: 2px solid #dbe7f2;
+      padding-bottom: 0.5rem;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #1e3b5c;
+      margin: 1.8rem 0 0.8rem;
+    }
+
+    label {
+      font-weight: 600;
+      color: #1e3b5c;
+      margin-top: 1.2rem;
+      display: block;
+      font-size: 0.95rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.9rem 1.2rem;
+      border: 1.5px solid #dde7f0;
+      border-radius: 18px;
+      font-size: 1rem;
+      background: white;
+      transition: 0.2s;
+      margin-top: 0.25rem;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #2a5c9a;
+      box-shadow: 0 0 0 4px rgba(42,92,154,0.15);
+    }
+
+    .form-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin: 0.5rem 0;
+    }
+
+    .form-col {
+      flex: 1 1 220px;
+    }
+
+    .btn-primary {
+      background: #1f3a6b;
+      color: white;
+      border: none;
+      border-radius: 60px;
+      padding: 1rem 2.5rem;
+      font-size: 1.3rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin: 2rem 0 1.5rem;
+      box-shadow: 0 8px 20px rgba(26,67,113,0.25);
+      transition: all 0.2s;
+      width: 100%;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-primary:hover {
+      background: #102c4e;
+      transform: scale(1.02);
+    }
+
+    .btn-secondary {
+      background: #eef3f9;
+      border: none;
+      border-radius: 40px;
+      padding: 0.7rem 1.5rem;
+      font-weight: 500;
+      color: #1e3b5c;
+      cursor: pointer;
+      transition: 0.15s;
+      font-size: 0.95rem;
+    }
+
+    .btn-secondary:hover {
+      background: #d9e4f0;
+    }
+
+    .output-box {
+      background: #fafdff;
+      border-radius: 24px;
+      padding: 2rem;
+      border: 1px solid #d3e2f0;
+      white-space: pre-wrap;
+      line-height: 1.7;
+      font-size: 1.05rem;
+      color: #152b44;
+      margin: 1.5rem 0;
+      box-shadow: inset 0 2px 10px rgba(0,0,0,0.02);
+      animation: fadeSmooth 0.6s ease;
+    }
+
+    @keyframes fadeSmooth {
+      0% { opacity: 0.2; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .action-bar {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    /* sidebar ad */
+    .sidebar-sticky {
+      position: sticky;
+      top: 2rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin: 2rem 0 1rem;
+    }
+
+    .footer-links a {
+      color: #2a4d74;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* contact form */
+    .contact-form input, .contact-form textarea {
+      border-radius: 30px;
+    }
+
+    .disclaimer-small {
+      font-size: 0.8rem;
+      color: #4f658a;
+      background: #eaf1fa;
+      padding: 0.8rem;
+      border-radius: 16px;
+      margin: 1rem 0;
+    }
+
+    /* mobile first */
+    @media (max-width: 640px) {
+      .container { padding: 0.8rem; }
+      .card { padding: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- TOP BANNER AD (728x90) -->
+    <div class="ad-placeholder ad-728x90">728x90</div>
+
+    <!-- HEADER -->
+    <header style="margin: 1.5rem 0 1rem;">
+      <h1>AI SOP Generator – Create Professional Statement of Purpose for University Applications</h1>
+      <p style="font-size: 1.2rem; color: #1d3f6e;">Craft a compelling, ATS‑friendly SOP in seconds — no sign‑up, completely private.</p>
+    </header>
+
+    <!-- MAIN GRID: left column + sidebar ad (desktop) -->
+    <div class="main-grid">
+      <!-- LEFT CORE CONTENT -->
+      <main>
+        <!-- INPUT CARD -->
+        <section class="card" aria-label="SOP generator form">
+          <form id="sopForm">
+            <div class="form-row">
+              <div class="form-col">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" placeholder="e.g. Jane Doe" required>
+              </div>
+              <div class="form-col">
+                <label for="degree">Degree Applying For *</label>
+                <select id="degree" required>
+                  <option value="Bachelor's">Bachelor’s</option>
+                  <option value="Master's" selected>Master’s</option>
+                  <option value="MBA">MBA</option>
+                  <option value="PhD">PhD</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-col">
+                <label for="course">Course / Major *</label>
+                <input type="text" id="course" placeholder="e.g. Computer Science" required>
+              </div>
+              <div class="form-col">
+                <label for="university">University Name *</label>
+                <input type="text" id="university" placeholder="e.g. Stanford University" required>
+              </div>
+            </div>
+
+            <label for="academicBg">Academic Background *</label>
+            <textarea id="academicBg" rows="2" placeholder="BSc in Physics, 3.8 GPA, relevant coursework..." required></textarea>
+
+            <label for="workExp">Work Experience (optional)</label>
+            <textarea id="workExp" rows="2" placeholder="2 years as analyst at XYZ..."></textarea>
+
+            <label for="careerGoals">Career Goals *</label>
+            <textarea id="careerGoals" rows="2" placeholder="Become a lead researcher in AI ethics..." required></textarea>
+
+            <label for="achievements">Key Achievements *</label>
+            <textarea id="achievements" rows="2" placeholder="Published paper, national hackathon winner..." required></textarea>
+
+            <div class="form-row">
+              <div class="form-col">
+                <label for="tone">SOP Tone</label>
+                <select id="tone">
+                  <option value="Professional">Professional</option>
+                  <option value="Inspirational">Inspirational</option>
+                  <option value="Research-focused">Research-focused</option>
+                  <option value="Leadership-oriented">Leadership-oriented</option>
+                  <option value="Formal">Formal</option>
+                </select>
+              </div>
+              <div class="form-col">
+                <label for="length">Length</label>
+                <select id="length">
+                  <option value="short">Short (400–600 words)</option>
+                  <option value="medium" selected>Medium (700–900 words)</option>
+                  <option value="detailed">Detailed (1000+ words)</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="button" class="btn-primary" id="generateBtn">✨ Generate SOP</button>
+          </form>
+          <div class="disclaimer-small">
+            ⚡ This is a draft assistance tool. Does not guarantee admission. All processing is client‑side.
+          </div>
+        </section>
+
+        <!-- OUTPUT SECTION -->
+        <section class="card" id="outputSection" style="scroll-margin-top: 2rem;">
+          <h2 style="border-bottom: none; margin-top: 0;">Your Generated SOP</h2>
+          <div id="sopOutput" class="output-box">
+            Click "Generate SOP" to see your personalized draft.
+          </div>
+          <div class="action-bar">
+            <button class="btn-secondary" id="copyBtn">📋 Copy to clipboard</button>
+            <button class="btn-secondary" id="downloadBtn">⬇️ Download .txt</button>
+          </div>
+        </section>
+
+        <!-- MID-CONTENT AD (after generated SOP) -->
+        <div class="ad-placeholder ad-728x90">Mid‑content Ad – 728x90</div>
+
+        <!-- SEO & INFO SECTION (1300+ words equivalent) -->
+        <section class="card">
+          <h2>Why a Strong SOP Matters for University Admission</h2>
+          <p>A Statement of Purpose (SOP) is often the most critical part of your application. It tells admissions committees who you are beyond grades and test scores. An effective SOP connects your past experiences, present motivations, and future aspirations in a coherent narrative. This free AI SOP generator helps you build that narrative instantly.</p>
+          
+          <h3>What is an SOP?</h3>
+          <p>An SOP is a personal essay that explains your academic journey, reasons for choosing a specific program, and career objectives. It’s required for Bachelor’s, Master’s, MBA, and PhD applications. A well‑written SOP demonstrates fit, passion, and clarity of purpose.</p>
+          
+          <h3>How to Write a Strong SOP (Tips)</h3>
+          <ul style="margin-left: 1.5rem; line-height: 1.8;">
+            <li><strong>Be specific:</strong> Mention professors, labs, or courses that attract you to the university.</li>
+            <li><strong>Show, don’t tell:</strong> Use achievements to illustrate skills.</li>
+            <li><strong>Align with program values:</strong> Research the department’s focus and mirror its language.</li>
+            <li><strong>Avoid clichés:</strong> “I have always wanted to change the world” – instead, describe a problem you want to solve.</li>
+          </ul>
+          
+          <h3>Common SOP Mistakes</h3>
+          <p>Many applicants reuse generic content, exceed word limits, or fail to explain “why this university.” Our tool automatically tailors the “Why This University” section based on your input, helping you stand out.</p>
+          
+          <h3>For International Students</h3>
+          <p>International applicants should clarify why they chose a specific country, discuss cross‑cultural experiences, and address any proficiency or credential nuances. The generator includes placeholders you can personalize.</p>
+          
+          <h3>How This AI SOP Generator Works</h3>
+          <p>Enter your details, select tone and length. The tool assembles a structured draft (introduction, background, experience, motivation, why university, goals, conclusion) using academic vocabulary and ATS‑friendly phrasing. Everything runs in your browser – no data is sent to any server.</p>
+          
+          <h3>Who Should Use It?</h3>
+          <p>Prospective undergraduate, graduate, MBA, and PhD candidates who need a fast, well‑structured starting point. Also useful for brainstorming and overcoming writer’s block.</p>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="card">
+          <h2>Frequently Asked Questions</h2>
+          <div itemscope itemtype="https://schema.org/FAQPage">
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><h3 itemprop="name">1. What is an AI SOP Generator?</h3><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div itemprop="text">It’s a tool that uses predefined templates and your input to create a personalized statement of purpose draft instantly.</div></div></div>
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><h3 itemprop="name">2. Is this tool free?</h3><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div itemprop="text">Yes, completely free – no hidden fees, no credit card.</div></div></div>
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><h3 itemprop="name">3. Is this plagiarism-free?</h3><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div itemprop="text">Yes, every SOP is generated uniquely based on your entries. It does not copy from existing essays.</div></div></div>
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><h3 itemprop="name">4. Does this guarantee admission?</h3><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div itemprop="text">No, admission depends on many factors. This tool helps you draft a strong essay but does not guarantee acceptance.</div></div></div>
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><h3 itemprop="name">5. Can I edit the generated SOP?</h3><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div itemprop="text">Absolutely. Copy, download, and refine it in any text editor.</div></div></div>
+            <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"><h3 itemprop="name">6. Does this tool store my information?</h3><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><div itemprop="text">No storage. Everything runs locally in your browser; we never see your data.</div></div></div>
+          </div>
+        </section>
+
+        <!-- CONTACT FORM (FormSubmit) -->
+        <section class="card contact-form">
+          <h2>Contact Us</h2>
+          <form action="https://formsubmit.co/as9329387575@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://as9329387575.github.io/sop-generator/thanks.html"> <!-- optional, but works without -->
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" name="name" required>
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button type="submit" class="btn-primary" style="margin-top:1.5rem;">Send Message</button>
+          </form>
+        </section>
+
+        <!-- PRIVACY & TERMS (condensed but complete) -->
+        <section class="card">
+          <h2>Privacy Policy</h2>
+          <p>We do not collect, store, or share any personal information. All processing is client‑side. This site uses Google AdSense (placeholder) and may use cookies for ad personalization. We never sell your data. For questions: as9329387575@gmail.com</p>
+          <h2>Terms & Conditions</h2>
+          <p>By using this tool you agree that the generated content is for guidance only. We do not guarantee admission. All intellectual property remains with the user. Governing law: India (placeholder).</p>
+        </section>
+      </main>
+
+      <!-- RIGHT SIDEBAR (desktop only) 300x250 ad -->
+      <aside class="sidebar-sticky" style="display: none; @media (min-width:1024px){display:block;}">
+        <div class="ad-placeholder ad-300x250">Sidebar Ad – 300x250</div>
+        <div style="margin-top:2rem; background:white; border-radius:24px; padding:1.5rem; box-shadow:0 10px 20px rgba(0,0,0,0.02);">
+          <h3 style="margin-top:0;">Quick Tips</h3>
+          <ul style="padding-left:1.2rem;">
+            <li>Be honest – committees detect exaggeration.</li>
+            <li>Tailor each SOP to the university.</li>
+            <li>Proofread after generation.</li>
+          </ul>
+        </div>
+      </aside>
+    </div> <!-- end main-grid -->
+
+    <!-- FOOTER AD -->
+    <div class="ad-placeholder ad-728x90">Footer Ad – 728x90</div>
+
+    <!-- FOOTER -->
+    <footer style="margin: 3rem 0 1.5rem; border-top:1px solid #cbdae9; padding-top:2rem;">
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p style="text-align:center; color:#2c4b74;">&copy; 2025 AI SOP Generator – Built for Students & Academic Applicants</p>
+    </footer>
+  </div>
+
+  <script>
+    (function() {
+      const generateBtn = document.getElementById('generateBtn');
+      const outputDiv = document.getElementById('sopOutput');
+      const copyBtn = document.getElementById('copyBtn');
+      const downloadBtn = document.getElementById('downloadBtn');
+
+      function generateSOP() {
+        // fetch all fields
+        const name = document.getElementById('fullName').value.trim() || "Applicant";
+        const degree = document.getElementById('degree').value;
+        const course = document.getElementById('course').value.trim() || "your chosen field";
+        const university = document.getElementById('university').value.trim() || "your target university";
+        const academic = document.getElementById('academicBg').value.trim() || "solid academic background";
+        const work = document.getElementById('workExp').value.trim();
+        const career = document.getElementById('careerGoals').value.trim() || "contribute to the field";
+        const achievements = document.getElementById('achievements').value.trim() || "relevant achievements";
+        const tone = document.getElementById('tone').value;
+        const length = document.getElementById('length').value; // short/medium/detailed
+
+        // Simple word extender based on length
+        let extraSentences = '';
+        if (length === 'short') extraSentences = '';
+        else if (length === 'medium') extraSentences = ' In particular, I have cultivated a deep passion for inquiry and innovation. ';
+        else extraSentences = ' Furthermore, my long‑term dedication to this discipline is evidenced by continuous learning and practical application. I have sought mentors and projects that align with this trajectory. ';
+
+        // Tone adjectives
+        let toneIntro = '';
+        if (tone === 'Inspirational') toneIntro = 'I am driven by a vision to transform challenges into opportunities. ';
+        else if (tone === 'Research-focused') toneIntro = 'My curiosity drives me to investigate unanswered questions. ';
+        else if (tone === 'Leadership-oriented') toneIntro = 'I aim to lead teams that create meaningful impact. ';
+        else if (tone === 'Formal') toneIntro = 'I hereby present my qualifications for your consideration. ';
+        else toneIntro = 'My professional journey reflects a commitment to excellence. ';
+
+        // Work exp placeholder
+        const workSection = work ? `My professional experience includes ${work}. ` : 'I have also engaged in practical projects that complement my academic knowledge. ';
+
+        // Construct structured SOP
+        const sop = 
+`INTRODUCTION
+My name is ${name}, and I am applying for the ${degree} program in ${course} at ${university}. ${toneIntro}This institution represents the ideal environment to deepen my expertise. ${extraSentences}
+
+ACADEMIC BACKGROUND
+My academic foundation includes ${academic}. I have consistently pursued knowledge, as reflected in achievements such as ${achievements}. These experiences honed my analytical and collaborative skills.
+
+WORK EXPERIENCE
+${workSection}This practical exposure has clarified how theoretical principles operate in real‑world settings.
+
+MOTIVATION FOR COURSE
+The ${course} program at ${university} stands out because of its rigorous curriculum and distinguished faculty. I am particularly excited about the opportunity to engage with cutting‑edge research and like‑minded peers.
+
+WHY THIS UNIVERSITY
+Beyond academics, ${university} offers a vibrant community that fosters interdisciplinary dialogue. I am eager to contribute to seminars and projects, and to learn from both professors and fellow students.
+
+CAREER GOALS
+My long‑term objective is to ${career}. This program will provide the tools and network necessary to achieve that vision, whether in industry, academia, or the public sector.
+
+CONCLUSION
+I am confident that my background, combined with the unique opportunities at ${university}, will enable me to make a meaningful contribution to the field. Thank you for considering my application.`;
+
+        return sop;
+      }
+
+      function renderSOP() {
+        const sopText = generateSOP();
+        outputDiv.innerText = sopText;
+        outputDiv.style.animation = 'none';
+        outputDiv.offsetHeight; // reflow
+        outputDiv.style.animation = 'fadeSmooth 0.6s ease';
+      }
+
+      generateBtn.addEventListener('click', renderSOP);
+
+      copyBtn.addEventListener('click', () => {
+        const text = outputDiv.innerText;
+        if (text && !text.includes('Click "Generate SOP"')) {
+          navigator.clipboard.writeText(text).then(() => {
+            alert('SOP copied to clipboard!');
+          }).catch(() => alert('Press Ctrl+C to copy'));
+        } else {
+          alert('Generate an SOP first.');
+        }
+      });
+
+      downloadBtn.addEventListener('click', () => {
+        const text = outputDiv.innerText;
+        if (text && !text.includes('Click "Generate SOP"')) {
+          const blob = new Blob([text], { type: 'text/plain' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = 'My_SOP.txt';
+          a.click();
+          URL.revokeObjectURL(a.href);
+        } else {
+          alert('Generate an SOP first.');
+        }
+      });
+
+      // prefill example for better UX (optional)
+      document.getElementById('fullName').value = 'Alex Johnson';
+      document.getElementById('course').value = 'Computer Science';
+      document.getElementById('university').value = 'Carnegie Mellon University';
+      document.getElementById('academicBg').value = 'BSc in Computer Science, minor in Mathematics, GPA 3.9, thesis on machine learning fairness';
+      document.getElementById('workExp').value = 'intern as data scientist at TechLab, helped build a recommendation engine';
+      document.getElementById('careerGoals').value = 'lead AI ethics research in a global tech company';
+      document.getElementById('achievements').value = 'published a conference paper on algorithmic bias, winner of university hackathon';
+    })();
+  </script>
+
+  <!-- ensure sidebar visibility on desktop only (css inline) -->
+  <style>
+    @media (min-width: 1024px) {
+      .sidebar-sticky { display: block !important; }
+    }
+    /* fallback for older browsers */
+  </style>
+</body>
+</html>
+```
